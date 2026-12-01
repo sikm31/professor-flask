@@ -1,0 +1,12 @@
+level0_low
+level0_med
+level0_hi
+level10_low
+level10_med
+level10_hi
+level20_low
+level20_med
+level20_hi
+long_chains
+lost_at_spawn
+win_level20

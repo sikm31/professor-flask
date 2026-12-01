@@ -1,0 +1,22 @@
+PFREPLAY 1
+# hard drops only, level 20, MED: the spawn point is blocked
+engine 1
+seed 7
+level 20
+speed MED
+end 56
+0 HARD
+5 HARD
+10 HARD
+15 HARD
+20 HARD
+25 HARD
+30 HARD
+35 HARD
+40 HARD
+45 HARD
+50 HARD
+55 HARD
+finalHash a57bd492b00653af
+result Lost
+stats ticks=56 virusesCleared=0 capsulesUsed=4 maxChain=0 garbageSent=0 garbageReceived=0

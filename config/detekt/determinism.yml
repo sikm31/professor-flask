@@ -1,0 +1,45 @@
+# Determinism rules for :shared:engine and :shared:rng (see CLAUDE.md, "Детерминизм движка").
+# Only the rules below are enabled. Float/Double types are covered by the verifyDeterminism task.
+config:
+  validation: true
+  warningsAsErrors: true
+
+build:
+  maxIssues: 0
+
+style:
+  active: true
+  ForbiddenImport:
+    active: true
+    imports:
+      - value: 'kotlin.random.*'
+        reason: 'Randomness only from :shared:rng seeded by the match seed.'
+      - value: 'java.util.Random'
+        reason: 'Randomness only from :shared:rng seeded by the match seed.'
+      - value: 'java.util.concurrent.ThreadLocalRandom'
+        reason: 'Randomness only from :shared:rng seeded by the match seed.'
+      - value: 'java.time.*'
+        reason: 'The engine must not read system time; time is the tick counter.'
+      - value: 'kotlin.time.Clock'
+        reason: 'The engine must not read system time; time is the tick counter.'
+      - value: 'kotlin.time.TimeSource'
+        reason: 'The engine must not read system time; time is the tick counter.'
+      - value: 'kotlin.system.*'
+        reason: 'The engine must not read system time.'
+  ForbiddenMethodCall:
+    active: true
+    methods:
+      - value: 'java.lang.System.currentTimeMillis'
+        reason: 'The engine must not read system time.'
+      - value: 'java.lang.System.nanoTime'
+        reason: 'The engine must not read system time.'
+      - value: 'java.lang.Math.random'
+        reason: 'Randomness only from :shared:rng.'
+      - value: 'kotlin.Int.toFloat'
+        reason: 'Integers only.'
+      - value: 'kotlin.Int.toDouble'
+        reason: 'Integers only.'
+      - value: 'kotlin.Long.toFloat'
+        reason: 'Integers only.'
+      - value: 'kotlin.Long.toDouble'
+        reason: 'Integers only.'

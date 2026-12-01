@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_level">Уровень %1$d</string>
+    <string name="game_viruses_left">Вирусов: %1$d</string>
+    <string name="game_pause">Пауза</string>
+    <string name="game_paused">Пауза</string>
+    <string name="game_resume">Продолжить</string>
+    <string name="game_exit">Выйти</string>
+    <string name="game_retry">Ещё раз</string>
+    <string name="game_won">Уровень пройден!</string>
+    <string name="game_lost">Игра окончена</string>
+    <string name="game_stat_time">Время: %1$d с</string>
+    <string name="game_stat_capsules">Капсул: %1$d</string>
+    <string name="game_stat_viruses">Вирусов уничтожено: %1$d</string>
+    <string name="game_next_level">Следующий уровень</string>
+    <string name="common_back">Назад</string>
+    <string name="menu_title">Профессор Колба</string>
+    <string name="menu_campaign">Кампания</string>
+    <string name="menu_free_play">Свободная игра</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="campaign_title">Выберите уровень</string>
+    <string name="campaign_level_locked">Уровень %1$d, закрыт</string>
+    <string name="campaign_level_open">Уровень %1$d</string>
+    <string name="free_play_title">Свободная игра</string>
+    <string name="free_play_level">Уровень: %1$d</string>
+    <string name="free_play_speed">Скорость</string>
+    <string name="free_play_start">Начать</string>
+    <string name="speed_low">Низкая</string>
+    <string name="speed_med">Средняя</string>
+    <string name="speed_hi">Высокая</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_sensitivity">Чувствительность свайпа: %1$d dp на столбец</string>
+    <string name="settings_split_rotate">Раздельный поворот (левая половина против часовой, правая по часовой)</string>
+    <string name="settings_shapes">Формы для дальтоников</string>
+</resources>
